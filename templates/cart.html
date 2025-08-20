@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Cart</title>
+</head>
+<body>
+    <h1>Your Shopping Cart</h1>
+    <div id="flash-messages"></div>
+
+    <div id="cart-container">
+        <p>Loading cart...</p>
+    </div>
+
+    <p><a href="{{ url_for('home') }}">Continue Shopping</a></p>
+    <script src="{{ url_for('static', filename='cart.js') }}"></script>
+</body>
+</html>
